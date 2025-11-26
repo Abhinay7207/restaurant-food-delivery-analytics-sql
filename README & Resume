@@ -1,0 +1,19 @@
+# Restaurant / Food Delivery Analytics (SQL Project)
+
+This project models a simplified Swiggy/Zomato-style food delivery system in
+MySQL and performs analytics on orders, cuisines, restaurants and delivery
+partners.
+
+## Tech
+- MySQL 8
+- SQL (joins, aggregates, basic analytics)
+
+## Files
+- schema.sql – database & table definitions
+- sample_data.sql – sample customers, restaurants, orders, etc.
+- analysis_queries.sql – analytical queries for insights
+
+## How to run
+1. Run `schema.sql`
+2. Run `sample_data.sql`
+3. Execute queries from `analysis_queries.sql`
